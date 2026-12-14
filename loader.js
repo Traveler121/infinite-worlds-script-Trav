@@ -3,8 +3,8 @@
 
     // --- CONFIGURATION & VERSION ---
     const SCRIPT_VERSION = "v4.4";
-    const REPO_OWNER = "hummingbird-tori";
-    const REPO_NAME = "infinite-worlds-script-bookmarklet";
+    const REPO_OWNER = "Traveler121";
+    const REPO_NAME = "infinite-worlds-script-Trav";
     const DEFAULT_BRANCH = "main";
 
     const ACTIVE_BRANCH = (() => {
