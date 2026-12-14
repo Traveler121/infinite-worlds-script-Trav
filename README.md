@@ -75,7 +75,7 @@ javascript:(function(){const s=document.createElement('script');s.src='[https://
 To test changes on a feature branch before merging to `main`, replace `main` in the bookmarklet URL with your branch name. `loader.js` will automatically detect the branch from the script path and load presets from that branch's `/script-jsons` folder:
 
 ```javascript
-javascript:(function(){const b='YOUR-BRANCH-NAME';const s=document.createElement('script');s.src='[https://raw.githack.com/YOUR-USERNAME/YOUR-REPO-NAME/'+encodeURIComponent(b)+'/loader.js?t='+Date.now();document.head.appendChild(s](https://raw.githack.com/YOUR-USERNAME/YOUR-REPO-NAME/'+encodeURIComponent(b)+'/loader.js?t='+Date.now();document.head.appendChild(s));})();
+javascript:(function(){const b='YOUR-BRANCH-NAME';const s=document.createElement('script');s.src='[https://raw.githack.com/Traveler121/infinite-worlds-script-Trav/'+encodeURIComponent(b)+'/loader.js?t='+Date.now();document.head.appendChild(s](https://raw.githack.com/Traveler121/infinite-worlds-script-Trav/'+encodeURIComponent(b)+'/loader.js?t='+Date.now();document.head.appendChild(s));})();
 ```
 
 > **Note on Update Propagation:** Due to CDN caching behavior via `raw.githack.com`, updates pushed to your repository may not always appear instantaneously. While the exact propagation timing can vary, updates have been observed to populate straight to the active bookmark without requiring a page refresh once the cache clears or fetches successfully.
