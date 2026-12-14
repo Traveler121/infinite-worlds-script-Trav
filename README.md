@@ -68,7 +68,8 @@ const DEFAULT_BRANCH = "main";
 4. **Update your bookmarklet URL** to point to your new repository by replacing the username and repository name in your browser bookmark:
 
 ```javascript
-javascript:(function(){const s=document.createElement('script');s.src='[https://raw.githack.com/YOUR-USERNAME/YOUR-REPO-NAME/main/loader.js';document.head.appendChild(s](https://raw.githack.com/YOUR-USERNAME/YOUR-REPO-NAME/main/loader.js';document.head.appendChild(s));})();
+javascript:(function(){const s=document.createElement('script');s.src='[https://raw.githack.com/Traveler121/infinite-worlds-script-Trav/main/loader.js';document.head.appendChild(s](https://raw.githack.com/Traveler121/infinite-worlds-script-Trav
+/main/loader.js';document.head.appendChild(s));})();
 ```
 
 ### Testing a Specific Branch
